@@ -2,3 +2,19 @@
 - Learning about foundation 
     Year 2
 - Learning about how to build project practicum and database
+    Year 3
+- Network Engineering I	3.0	(1.5-2)
+Web Technologies and Cloud Computing I	3.0	(1.5-2)
+Database II	3.0	(1.5-2)
+Operating System	3.0	(1.5-2)
+Object Oriented Analysis and Design	3.0	(1.5-2)
+General English V	4.0	(4-0)
+Project Practicum	1.0	(0-4)
+SEMESTER II	 	 
+Network Engineering II	3.0	(1.5-2)
+Web Technology & Cloud Computing II	3.0	(1.5-2)
+Mobile Application Development I	3.0	(1.5-2)
+Software Engineering	3.0	(3-0)
+Introduction to Computer Graphic	3.0	(1.5-2)
+General English VI	4.0	(4-0)
+Project Practicum	1.0	(0-4)
