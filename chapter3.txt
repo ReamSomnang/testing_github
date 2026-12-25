@@ -18,3 +18,21 @@ Software Engineering	3.0	(3-0)
 Introduction to Computer Graphic	3.0	(1.5-2)
 General English VI	4.0	(4-0)
 Project Practicum	1.0	(0-4)
+    Year 4
+- SEMESTER I	 	 
+Mobile Application Development II	3.0	(1.5-2)
+Management Information System	3.0	(3-0)
+Introduction to Data Mining	3.0	(3-0)
+UI/UX Design	3.0	(1.5-2)
+Information Security	3.0	(3-0)
+Entrepreneurship	3.0	(3-0)
+Final Project	1.0	(0-2)
+SEMESTER II	 	 
+Option 1	 	 
+Fin Tech	3.0	(1.5-2)
+Artificial Intelligence	3.0	(3-0)
+Introduction to Cryptography	3.0	(1.5-2)
+Professionalism Computing & Ethics	3.0	(3-0)
+Project Report	5.0	(0-10)
+Option 2	 	 
+Internship (Hard Skill) & Thesis (GPA>3.5)	14.0	-
